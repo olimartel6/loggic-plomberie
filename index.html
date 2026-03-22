@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plomberie Expert | Plombier certifié à Québec — Urgence 24h/7j</title>
+<meta name="description" content="Plombier certifié à Québec et Lévis. Débouchage d'urgence, inspection par caméra, rénovation. Réponse en moins de 30 minutes. Appelez (418) 803-3323.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--blue:#2563EB;--blue-dark:#1D4ED8;--orange:#F97316;--orange-dark:#EA580C;
+--bg:#F8FAFC;--text:#1E293B;--dark:#0F172A;--dark-mid:#1E293B;
+--gray-100:#F1F5F9;--gray-200:#E2E8F0;--gray-300:#CBD5E1;--gray-400:#94A3B8;--gray-500:#64748B;
+--radius:12px;--radius-sm:8px;--radius-lg:16px;--radius-pill:999px;
+--shadow-sm:0 1px 2px rgba(0,0,0,.05);--shadow:0 4px 6px -1px rgba(0,0,0,.07),0 2px 4px -2px rgba(0,0,0,.05);
+--shadow-lg:0 10px 25px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.05);
+--shadow-xl:0 20px 50px -12px rgba(0,0,0,.15);
+--transition:250ms cubic-bezier(.4,0,.2,1);
+--max-w:1200px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Open Sans',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3,h4,h5,h6{font-family:'Poppins',system-ui,sans-serif;line-height:1.2;font-weight:700}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+
+/* Skip Link */
+.skip-link{position:absolute;top:-100%;left:16px;background:var(--blue);color:#fff;padding:8px 16px;border-radius:var(--radius-sm);z-index:10000;font-weight:600;transition:top var(--transition)}
+.skip-link:focus{top:16px}
+
+/* Container */
+.container{width:100%;max-width:var(--max-w);margin:0 auto;padding:0 20px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--radius-sm);font-family:'Poppins',sans-serif;font-weight:600;font-size:.95rem;transition:all var(--transition);cursor:pointer;white-space:nowrap;position:relative;overflow:hidden}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 4px 14px rgba(249,115,22,.35)}
+.btn-orange:hover,.btn-orange:focus-visible{background:var(--orange-dark);box-shadow:0 6px 24px rgba(249,115,22,.5);transform:translateY(-2px)}
+.btn-ghost{border:2px solid rgba(255,255,255,.3);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:#fff;background:rgba(255,255,255,.06);transform:translateY(-2px)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 4px 14px rgba(37,99,235,.3)}
+.btn-blue:hover,.btn-blue:focus-visible{background:var(--blue-dark);box-shadow:0 6px 24px rgba(37,99,235,.45);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn:active{transform:translateY(0)!important}
+
+/* Overline */
+.overline{font-family:'Poppins',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.section-header{text-align:center;margin-bottom:56px}
+.section-header h2{font-size:clamp(1.75rem,4vw,2.5rem);margin-bottom:12px}
+.section-header p{color:var(--gray-500);max-width:560px;margin:0 auto;font-size:1.05rem}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.25s}
+.reveal-delay-4{transition-delay:.3s}
+
+@media(prefers-reduced-motion:reduce){
+.reveal{opacity:1;transform:none;transition:none}
+.reveal.visible{transition:none}
+html{scroll-behavior:auto}
+.btn,.btn-orange,.btn-ghost,.btn-blue{transition:none}
+.nav{transition:none!important}
+#hero-canvas{display:none!important}
+}
+
+/* ============ NAV ============ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:all .35s ease}
+.nav.scrolled{background:rgba(15,23,42,.85);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:10px 0;box-shadow:0 1px 24px rgba(0,0,0,.15)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.nav-logo{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;color:#fff;display:flex;align-items:center;gap:8px}
+.nav-logo svg{width:28px;height:28px;color:var(--blue)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{color:rgba(255,255,255,.75);font-size:.9rem;font-weight:500;transition:color var(--transition);position:relative}
+.nav-links a:hover,.nav-links a:focus-visible{color:#fff}
+.nav-links a:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+.nav-cta{padding:10px 20px;font-size:.85rem}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;padding:8px;cursor:pointer;background:none;border:none}
+.nav-hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all var(--transition)}
+.nav-mobile{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(15,23,42,.98);backdrop-filter:blur(20px);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.nav-mobile.open{opacity:1;pointer-events:all}
+.nav-mobile a{color:#fff;font-family:'Poppins',sans-serif;font-size:1.25rem;font-weight:600}
+.nav-mobile-close{position:absolute;top:20px;right:20px;color:#fff;padding:8px;cursor:pointer;background:none;border:none}
+.nav-mobile-close svg{width:28px;height:28px}
+
+@media(max-width:768px){
+.nav-links{display:none}
+.nav-hamburger{display:flex}
+.nav-mobile{display:flex}
+}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,var(--dark) 0%,var(--dark-mid) 100%);overflow:hidden;padding:120px 0 80px}
+.hero-bg-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.35}
+.hero::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(15,23,42,.8) 0%,rgba(30,41,59,.7) 100%);z-index:1}
+#hero-canvas{position:absolute;top:0;left:0;width:100%;height:100%;opacity:.25;pointer-events:none;z-index:2}
+.hero-content{position:relative;z-index:3;max-width:720px}
+.hero .overline{color:var(--gray-400);letter-spacing:.1em;font-size:.78rem;margin-bottom:20px}
+.hero h1{font-size:clamp(2.25rem,5.5vw,3.75rem);color:#fff;font-weight:800;margin-bottom:24px;line-height:1.1}
+.hero h1 span{color:var(--orange)}
+.hero-sub{font-size:clamp(1rem,2vw,1.2rem);color:var(--gray-400);margin-bottom:36px;max-width:540px;line-height:1.7}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:56px}
+.trust-strip{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.trust-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.65);font-size:.85rem;font-weight:500}
+.trust-item svg{width:18px;height:18px;color:var(--orange);flex-shrink:0}
+.trust-divider{width:1px;height:20px;background:rgba(255,255,255,.15)}
+
+@media(max-width:640px){
+.hero{padding:100px 0 60px;min-height:auto}
+.hero-ctas .btn{width:100%;justify-content:center}
+.trust-divider{display:none}
+.trust-strip{gap:16px}
+}
+
+/* ============ URGENCY BANNER ============ */
+.urgency{background:linear-gradient(135deg,var(--orange),#FB923C);padding:28px 0;text-align:center}
+.urgency-inner{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.urgency p{color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(1rem,2.5vw,1.25rem)}
+.urgency a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:.95rem;transition:opacity var(--transition)}
+.urgency a:hover{opacity:.85}
+.urgency a:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+
+/* ============ SERVICES BANNER ============ */
+.services-banner{width:100%;height:280px;object-fit:cover;border-radius:var(--radius-lg);margin-bottom:48px;box-shadow:var(--shadow-lg)}
+
+/* ============ SERVICES ============ */
+.services{padding:100px 0;background:var(--bg)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service-card{background:#fff;padding:36px 28px;border-radius:var(--radius);border:1px solid var(--gray-200);transition:all var(--transition);position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--blue);transform:scaleX(0);transition:transform var(--transition);transform-origin:left}
+.service-card:hover::before{transform:scaleX(1)}
+.service-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px);border-color:transparent}
+.service-icon{width:48px;height:48px;background:rgba(37,99,235,.08);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.service-icon svg{width:24px;height:24px;color:var(--blue)}
+.service-card h3{font-size:1.1rem;margin-bottom:8px}
+.service-card p{color:var(--gray-500);font-size:.9rem;line-height:1.6}
+
+@media(max-width:768px){.services-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(max-width:480px){.services-grid{grid-template-columns:1fr}}
+
+/* ============ WHY US ============ */
+.why{padding:100px 0;position:relative;overflow:hidden}
+.why-bg-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.why::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(255,255,255,.92);z-index:1}
+.why>.container{position:relative;z-index:2}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.stat-card{text-align:center;padding:32px 16px}
+.stat-number{font-family:'Poppins',sans-serif;font-size:clamp(2.5rem,5vw,3.5rem);font-weight:800;color:var(--blue);line-height:1;margin-bottom:8px}
+.stat-label{color:var(--gray-500);font-size:.95rem;font-weight:500}
+
+@media(max-width:768px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:20px}}
+@media(max-width:480px){.stats-grid{grid-template-columns:1fr}}
+
+/* ============ PROCESS ============ */
+.process{padding:100px 0;background:var(--bg)}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;position:relative}
+.process-grid::before{content:'';position:absolute;top:48px;left:calc(16.66% + 20px);right:calc(16.66% + 20px);height:2px;background:var(--gray-200)}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-img{width:100px;height:100px;border-radius:50%;object-fit:cover;margin:0 auto 16px;box-shadow:var(--shadow-lg);border:3px solid var(--gray-200)}
+.step-badge{width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.5rem;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:0 4px 16px rgba(37,99,235,.3)}
+.step-icon{width:44px;height:44px;margin:0 auto 16px;color:var(--gray-400)}
+.step-icon svg{width:100%;height:100%}
+.process-step h3{font-size:1.15rem;margin-bottom:8px}
+.process-step p{color:var(--gray-500);font-size:.9rem;max-width:260px;margin:0 auto;line-height:1.6}
+
+@media(max-width:768px){
+.process-grid{grid-template-columns:1fr;gap:48px}
+.process-grid::before{display:none}
+}
+
+/* ============ TESTIMONIALS ============ */
+.testimonials{padding:100px 0;background:var(--dark)}
+.testimonials .overline{color:var(--orange)}
+.testimonials .section-header h2{color:#fff}
+.testimonials .section-header p{color:var(--gray-400)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:32px;transition:all var(--transition)}
+.testimonial-card:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);transform:translateY(-4px)}
+.stars{display:flex;gap:2px;margin-bottom:20px}
+.stars svg{width:18px;height:18px;color:var(--orange)}
+.testimonial-card blockquote{color:rgba(255,255,255,.85);font-size:1rem;line-height:1.7;margin-bottom:24px;font-style:italic}
+.testimonial-author-row{display:flex;align-items:center;gap:12px}
+.testimonial-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.15)}
+.testimonial-author{font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:.9rem}
+.testimonial-loc{color:var(--gray-400);font-size:.8rem;margin-top:2px}
+
+@media(max-width:768px){.testimonials-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}}
+
+/* ============ REALISATIONS GALLERY ============ */
+.realisations{padding:100px 0;background:var(--bg)}
+.gallery-scroll{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gallery-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/3}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s cubic-bezier(.4,0,.2,1)}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item::after{content:'';position:absolute;bottom:0;left:0;right:0;height:40%;background:linear-gradient(to top,rgba(0,0,0,.25),transparent);pointer-events:none}
+@media(max-width:768px){
+.gallery-scroll{grid-template-columns:1fr 1fr;gap:12px}
+}
+@media(max-width:480px){
+.gallery-scroll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+.gallery-item{min-width:75vw;scroll-snap-align:start;aspect-ratio:4/3;flex-shrink:0}
+}
+
+/* ============ SERVICE AREAS ============ */
+.areas{padding:100px 0;position:relative;overflow:hidden}
+.areas-bg-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.areas::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(255,255,255,.93);z-index:1}
+.areas>.container{position:relative;z-index:2}
+.area-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;max-width:700px;margin:0 auto}
+.area-pill{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;background:var(--gray-100);border:1px solid var(--gray-200);border-radius:var(--radius-pill);font-weight:600;font-size:.9rem;transition:all var(--transition);cursor:default}
+.area-pill:hover{background:rgba(37,99,235,.06);border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.area-pill svg{width:16px;height:16px;color:var(--blue);flex-shrink:0}
+
+/* ============ OFFER ============ */
+.offer{padding:100px 0;background:var(--bg)}
+.offer-box{max-width:680px;margin:0 auto;text-align:center;background:#fff;border-radius:var(--radius-lg);padding:56px 40px;position:relative;border:2px solid transparent;background-clip:padding-box;box-shadow:var(--shadow-xl)}
+.offer-box::before{content:'';position:absolute;inset:-2px;border-radius:calc(var(--radius-lg) + 2px);background:linear-gradient(135deg,var(--blue),var(--orange));z-index:-1}
+.offer-badge{display:inline-block;background:var(--orange);color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:var(--radius-pill);margin-bottom:24px}
+.offer-box h2{font-size:clamp(1.5rem,3.5vw,2rem);margin-bottom:16px}
+.offer-box h2 span{color:var(--blue)}
+.offer-desc{color:var(--gray-500);font-size:1.05rem;margin-bottom:12px;line-height:1.7}
+.offer-urgency{font-family:'Poppins',sans-serif;font-weight:700;color:var(--orange);font-size:1.1rem;margin-bottom:32px}
+.offer-box .btn-orange{font-size:1.1rem;padding:16px 36px}
+
+@media(max-width:480px){.offer-box{padding:40px 24px}}
+
+/* ============ FAQ ============ */
+.faq{padding:100px 0;background:#fff}
+.faq-list{max-width:720px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--gray-200)}
+.faq-item:first-child{border-top:1px solid var(--gray-200)}
+.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 0;text-align:left;font-family:'Poppins',sans-serif;font-weight:600;font-size:1rem;color:var(--text);cursor:pointer;background:none;border:none;transition:color var(--transition)}
+.faq-question:hover{color:var(--blue)}
+.faq-question:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+.faq-chevron{width:20px;height:20px;flex-shrink:0;transition:transform var(--transition);color:var(--gray-400)}
+.faq-item.open .faq-chevron{transform:rotate(180deg);color:var(--blue)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-answer-inner{padding:0 0 24px;color:var(--gray-500);line-height:1.7;font-size:.95rem}
+
+/* ============ FINAL CTA ============ */
+.final-cta{padding:100px 0;position:relative;overflow:hidden;text-align:center}
+.final-cta-bg-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.final-cta::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(15,23,42,.88),rgba(30,41,59,.85));z-index:1}
+.final-cta>.container{position:relative;z-index:2}
+.final-cta h2{font-size:clamp(1.75rem,4vw,2.75rem);color:#fff;margin-bottom:16px}
+.final-cta .phone{font-family:'Poppins',sans-serif;font-size:clamp(2rem,5vw,3.25rem);font-weight:800;color:var(--orange);display:block;margin-bottom:32px;transition:opacity var(--transition)}
+.final-cta .phone:hover{opacity:.85}
+.final-cta .phone:focus-visible{outline:2px solid var(--orange);outline-offset:6px;border-radius:4px}
+.final-cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ============ FOOTER ============ */
+.footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.06);padding:64px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+.footer-brand p{color:var(--gray-400);font-size:.9rem;margin-top:12px;max-width:280px;line-height:1.7}
+.footer h4{font-family:'Poppins',sans-serif;font-weight:600;color:#fff;font-size:.9rem;margin-bottom:16px;text-transform:uppercase;letter-spacing:.05em}
+.footer ul li{margin-bottom:10px}
+.footer ul li a{color:var(--gray-400);font-size:.85rem;transition:color var(--transition)}
+.footer ul li a:hover{color:#fff}
+.footer ul li a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
+.footer-contact-item{display:flex;align-items:start;gap:10px;color:var(--gray-400);font-size:.85rem;margin-bottom:12px}
+.footer-contact-item svg{width:16px;height:16px;flex-shrink:0;margin-top:3px;color:var(--blue)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.06);padding-top:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-bottom p{color:var(--gray-500);font-size:.8rem}
+
+@media(max-width:768px){
+.footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+}
+@media(max-width:480px){
+.footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Skip Link -->
+<a href="#main" class="skip-link">Aller au contenu principal</a>
+
+<!-- ====== NAV ====== -->
+<nav class="nav" id="nav" role="navigation" aria-label="Navigation principale">
+<div class="container nav-inner">
+<a href="#" class="nav-logo" aria-label="Plomberie Expert - Accueil">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 8h12"/><path d="M11 12v6a2 2 0 0 0 4 0v-6"/><path d="M6 12v6a2 2 0 0 0 4 0v-6"/></svg>
+Plomberie Expert
+</a>
+<div class="nav-links">
+<a href="#services">Services</a>
+<a href="#why">Pourquoi nous</a>
+<a href="#testimonials">Témoignages</a>
+<a href="#contact">Contact</a>
+<a href="tel:4188033323" class="btn btn-orange nav-cta" aria-label="Appeler (418) 803-3323">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+(418) 803-3323
+</a>
+</div>
+<button class="nav-hamburger" id="navHamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+</div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="nav-mobile" id="navMobile" role="dialog" aria-label="Menu mobile">
+<button class="nav-mobile-close" id="navClose" aria-label="Fermer le menu">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+</button>
+<a href="#services" class="nav-mobile-link">Services</a>
+<a href="#why" class="nav-mobile-link">Pourquoi nous</a>
+<a href="#testimonials" class="nav-mobile-link">Témoignages</a>
+<a href="#contact" class="nav-mobile-link">Contact</a>
+<a href="tel:4188033323" class="btn btn-orange" style="margin-top:12px">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+(418) 803-3323
+</a>
+</div>
+
+<!-- ====== HERO ====== -->
+<main id="main">
+<section class="hero" aria-label="Accueil">
+<img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=1920&q=80" alt="Plombier professionnel au travail" class="hero-bg-img">
+<canvas id="hero-canvas" aria-hidden="true"></canvas>
+<div class="container hero-content">
+<p class="overline reveal">Plombier certifié &middot; Québec &amp; Lévis &middot; 24h/7j</p>
+<h1 class="reveal reveal-delay-1">Un problème de plomberie?<br><span>Réglé en moins de 60 minutes.</span></h1>
+<p class="hero-sub reveal reveal-delay-2">Débouchage d'urgence, inspection par caméra et réparations — sans frais cachés, garanti.</p>
+<div class="hero-ctas reveal reveal-delay-3">
+<a href="tel:4188033323" class="btn btn-orange" aria-label="Appeler (418) 803-3323">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+Appeler maintenant
+</a>
+<a href="#contact" class="btn btn-ghost">Soumission gratuite</a>
+</div>
+<div class="trust-strip reveal reveal-delay-4">
+<div class="trust-item">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+4.9&#9733; Google
+</div>
+<div class="trust-divider" aria-hidden="true"></div>
+<div class="trust-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+500+ interventions
+</div>
+<div class="trust-divider" aria-hidden="true"></div>
+<div class="trust-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+Réponse &lt; 30 min
+</div>
+<div class="trust-divider" aria-hidden="true"></div>
+<div class="trust-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+Licence RBQ
+</div>
+</div>
+</div>
+</section>
+
+<!-- ====== URGENCY BANNER ====== -->
+<section class="urgency" aria-label="Alerte urgence">
+<div class="container urgency-inner">
+<p>Chaque minute compte. Un dégât d'eau peut coûter 10&nbsp;000$ en dommages.</p>
+<a href="tel:4188033323">Appelez maintenant &rarr;</a>
+</div>
+</section>
+
+<!-- ====== SERVICES ====== -->
+<section class="services" id="services" aria-label="Nos services">
+<div class="container">
+<img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1200&q=80" alt="Salle de bain moderne avec finitions haut de gamme" class="services-banner reveal" loading="lazy">
+<div class="section-header reveal">
+<p class="overline">Ce qu'on fait</p>
+<h2>Nos services</h2>
+<p>Solutions complètes de plomberie pour résidentiel et commercial.</p>
+</div>
+<div class="services-grid">
+
+<div class="service-card reveal">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+</div>
+<h3>Débouchage d'urgence</h3>
+<p>Intervention rapide pour drains bouchés, refoulements et obstructions de toutes sortes.</p>
+</div>
+
+<div class="service-card reveal reveal-delay-1">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+</div>
+<h3>Inspection par caméra</h3>
+<p>Diagnostic précis avec caméra haute définition pour localiser les problèmes cachés.</p>
+</div>
+
+<div class="service-card reveal reveal-delay-2">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/><path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/><line x1="12" y1="13" x2="12" y2="17"/><line x1="8" y1="13" x2="8" y2="15"/><line x1="16" y1="13" x2="16" y2="15"/></svg>
+</div>
+<h3>Installation sanitaire</h3>
+<p>Pose de toilettes, lavabos, robinetterie et systèmes de plomberie complets.</p>
+</div>
+
+<div class="service-card reveal">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v3"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+</div>
+<h3>Rénovation salle de bain</h3>
+<p>Transformation complète de votre salle de bain avec finitions haut de gamme.</p>
+</div>
+
+<div class="service-card reveal reveal-delay-1">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+</div>
+<h3>Réparation de tuyauterie</h3>
+<p>Réparation et remplacement de tuyaux, joints et raccords avec garantie.</p>
+</div>
+
+<div class="service-card reveal reveal-delay-2">
+<div class="service-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+</div>
+<h3>Service 24h/7j</h3>
+<p>Disponibles jour et nuit, 365 jours par année pour toute urgence de plomberie.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ====== WHY US ====== -->
+<section class="why" id="why" aria-label="Pourquoi nous choisir">
+<img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=80" alt="Tuyauterie et eau" class="why-bg-img" loading="lazy">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">Notre engagement</p>
+<h2>Pourquoi 500+ clients nous font confiance</h2>
+</div>
+<div class="stats-grid">
+<div class="stat-card reveal">
+<div class="stat-number" data-target="30" data-prefix="< " data-suffix=" min">< 30 min</div>
+<div class="stat-label">Temps de réponse</div>
+</div>
+<div class="stat-card reveal reveal-delay-1">
+<div class="stat-number" data-target="0" data-prefix="" data-suffix=" $">0 $</div>
+<div class="stat-label">Frais cachés</div>
+</div>
+<div class="stat-card reveal reveal-delay-2">
+<div class="stat-number" data-static="24/7">24/7</div>
+<div class="stat-label">Disponibilité</div>
+</div>
+<div class="stat-card reveal reveal-delay-3">
+<div class="stat-number" data-target="100" data-prefix="" data-suffix="%">100%</div>
+<div class="stat-label">Satisfaction garantie</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ====== PROCESS ====== -->
+<section class="process" aria-label="Notre processus">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">Simple et rapide</p>
+<h2>Comment ça marche</h2>
+</div>
+<div class="process-grid">
+<div class="process-step reveal">
+<img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=400&q=80" alt="Appel téléphonique" class="step-img" loading="lazy">
+<div class="step-badge">1</div>
+<div class="step-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+</div>
+<h3>Appelez-nous</h3>
+<p>Décrivez votre problème, on arrive rapidement chez vous.</p>
+</div>
+<div class="process-step reveal reveal-delay-1">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=400&q=80" alt="Inspection et diagnostic de plomberie" class="step-img" loading="lazy">
+<div class="step-badge">2</div>
+<div class="step-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+</div>
+<h3>Diagnostic gratuit</h3>
+<p>Inspection complète sans surprise, on vous explique tout.</p>
+</div>
+<div class="process-step reveal reveal-delay-2">
+<img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80" alt="Travail terminé avec succès" class="step-img" loading="lazy">
+<div class="step-badge">3</div>
+<div class="step-icon">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+</div>
+<h3>Problème réglé</h3>
+<p>Travail propre, prix fixe, garanti. Vous êtes satisfait ou on revient.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ====== TESTIMONIALS ====== -->
+<section class="testimonials" id="testimonials" aria-label="Témoignages de clients">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">Témoignages</p>
+<h2>Ce que nos clients disent</h2>
+<p>La confiance de nos clients est notre plus grande fierté.</p>
+</div>
+<div class="testimonials-grid">
+
+<div class="testimonial-card reveal">
+<div class="stars" aria-label="5 étoiles sur 5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+</div>
+<blockquote>&laquo; Tuyau éclaté à 2h du matin. Ils étaient là en 25 minutes. Travail impeccable. &raquo;</blockquote>
+<div class="testimonial-author-row">
+<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Photo de Marc" class="testimonial-avatar" loading="lazy">
+<div>
+<div class="testimonial-author">Marc D.</div>
+<div class="testimonial-loc">Québec</div>
+</div>
+</div>
+</div>
+
+<div class="testimonial-card reveal reveal-delay-1">
+<div class="stars" aria-label="5 étoiles sur 5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+</div>
+<blockquote>&laquo; Rénovation complète de notre salle de bain. Résultat digne d'un magazine. &raquo;</blockquote>
+<div class="testimonial-author-row">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Photo de Sophie" class="testimonial-avatar" loading="lazy">
+<div>
+<div class="testimonial-author">Sophie L.</div>
+<div class="testimonial-loc">Lévis</div>
+</div>
+</div>
+</div>
+
+<div class="testimonial-card reveal reveal-delay-2">
+<div class="stars" aria-label="5 étoiles sur 5">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+</div>
+<blockquote>&laquo; Transparence totale sur les prix. Aucune surprise à la facture. &raquo;</blockquote>
+<div class="testimonial-author-row">
+<img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Photo de Jean-Pierre" class="testimonial-avatar" loading="lazy">
+<div>
+<div class="testimonial-author">Jean-Pierre R.</div>
+<div class="testimonial-loc">Charlesbourg</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ====== NOS REALISATIONS ====== -->
+<section class="realisations" aria-label="Nos réalisations">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">Portfolio</p>
+<h2>Nos réalisations</h2>
+<p>Découvrez quelques-unes de nos transformations de salles de bain et cuisines.</p>
+</div>
+<div class="gallery-scroll reveal">
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=80" alt="Salle de bain luxueuse rénovée" loading="lazy">
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=600&q=80" alt="Salle de bain moderne avec douche vitrée" loading="lazy">
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80" alt="Rénovation complète de salle de bain" loading="lazy">
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?w=600&q=80" alt="Cuisine moderne avec plomberie neuve" loading="lazy">
+</div>
+</div>
+</div>
+</section>
+
+<!-- ====== SERVICE AREAS ====== -->
+<section class="areas" aria-label="Zones desservies">
+<img src="https://images.unsplash.com/photo-1568797629192-789acf8e4df3?w=1920&q=80" alt="Vue panoramique de la ville de Québec" class="areas-bg-img" loading="lazy">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">Zones desservies</p>
+<h2>On couvre toute la région de Québec</h2>
+<p>Service rapide dans tous les quartiers et villes avoisinantes.</p>
+</div>
+<div class="area-pills reveal">
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Québec
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Lévis
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Beauport
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Charlesbourg
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Saint-Augustin
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+L'Ancienne-Lorette
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Sainte-Foy
+</span>
+<span class="area-pill">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+Cap-Rouge
+</span>
+</div>
+</div>
+</section>
+
+<!-- ====== OFFER ====== -->
+<section class="offer" aria-label="Offre spéciale">
+<div class="container">
+<div class="offer-box reveal">
+<span class="offer-badge">Offre spéciale</span>
+<h2>Première inspection <span>GRATUITE</span> + 15% de rabais sur votre premier service</h2>
+<p class="offer-desc">Offre valide pour les 20 prochains clients seulement.</p>
+<p class="offer-urgency">Il reste 7 places</p>
+<a href="tel:4188033323" class="btn btn-orange">
+Réclamer mon offre &rarr;
+</a>
+</div>
+</div>
+</section>
+
+<!-- ====== FAQ ====== -->
+<section class="faq" id="faq" aria-label="Foire aux questions">
+<div class="container">
+<div class="section-header reveal">
+<p class="overline">FAQ</p>
+<h2>Questions fréquentes</h2>
+</div>
+<div class="faq-list reveal">
+
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false">
+Quels sont vos tarifs?
+<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="faq-answer" role="region">
+<div class="faq-answer-inner">Nos tarifs varient selon le type d'intervention. Nous offrons un diagnostic gratuit et un devis détaillé avant tout travail. Aucun frais caché — le prix convenu est le prix final. Appelez-nous pour une soumission gratuite et sans engagement.</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false">
+Êtes-vous disponibles la nuit et les fins de semaine?
+<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="faq-answer" role="region">
+<div class="faq-answer-inner">Absolument. Notre équipe est disponible 24 heures sur 24, 7 jours sur 7, incluant les jours fériés. Les urgences de plomberie n'attendent pas, et nous non plus.</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false">
+Offrez-vous une garantie sur vos travaux?
+<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="faq-answer" role="region">
+<div class="faq-answer-inner">Oui, tous nos travaux sont garantis. Nous offrons une garantie satisfaction : si le problème persiste, nous revenons sans frais supplémentaires. Nous détenons une licence RBQ valide et une assurance responsabilité complète.</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false">
+Couvrez-vous ma région?
+<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="faq-answer" role="region">
+<div class="faq-answer-inner">Nous desservons toute la grande région de Québec incluant Québec, Lévis, Beauport, Charlesbourg, Saint-Augustin, L'Ancienne-Lorette, Sainte-Foy et Cap-Rouge. Si vous n'êtes pas certain, appelez-nous et on vous confirmera rapidement.</div>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" aria-expanded="false">
+Comment fonctionne l'inspection par caméra?
+<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+</button>
+<div class="faq-answer" role="region">
+<div class="faq-answer-inner">Nous insérons une caméra haute définition dans vos canalisations pour visualiser l'intérieur de vos tuyaux en temps réel. Cela nous permet de localiser avec précision les blocages, fissures ou racines d'arbres, sans aucune démolition. Le diagnostic est rapide et non invasif.</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ====== FINAL CTA ====== -->
+<section class="final-cta" id="contact" aria-label="Contactez-nous">
+<img src="https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=1920&q=80" alt="Salle de bain moderne et propre" class="final-cta-bg-img" loading="lazy">
+<div class="container">
+<h2 class="reveal">Un problème de plomberie? On est là.</h2>
+<a href="tel:4188033323" class="phone reveal reveal-delay-1" aria-label="Appeler (418) 803-3323">(418) 803-3323</a>
+<div class="final-cta-btns reveal reveal-delay-2">
+<a href="tel:4188033323" class="btn btn-orange">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+Appeler maintenant
+</a>
+<a href="mailto:info@plomberieexpert.ca" class="btn btn-ghost">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+Envoyer un message
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer" role="contentinfo">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="#" class="nav-logo" style="color:#fff;margin-bottom:4px" aria-label="Plomberie Expert">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:28px;height:28px;color:var(--blue)"><path d="M6 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 8h12"/><path d="M11 12v6a2 2 0 0 0 4 0v-6"/><path d="M6 12v6a2 2 0 0 0 4 0v-6"/></svg>
+Plomberie Expert
+</a>
+<p>Votre plombier de confiance dans la région de Québec. Service professionnel, rapide et garanti depuis plus de 10 ans.</p>
+</div>
+<div>
+<h4>Services</h4>
+<ul>
+<li><a href="#services">Débouchage d'urgence</a></li>
+<li><a href="#services">Inspection par caméra</a></li>
+<li><a href="#services">Installation sanitaire</a></li>
+<li><a href="#services">Rénovation salle de bain</a></li>
+<li><a href="#services">Réparation de tuyauterie</a></li>
+</ul>
+</div>
+<div>
+<h4>Zones desservies</h4>
+<ul>
+<li><a href="#" tabindex="-1">Québec</a></li>
+<li><a href="#" tabindex="-1">Lévis</a></li>
+<li><a href="#" tabindex="-1">Beauport</a></li>
+<li><a href="#" tabindex="-1">Charlesbourg</a></li>
+<li><a href="#" tabindex="-1">Saint-Augustin</a></li>
+<li><a href="#" tabindex="-1">L'Ancienne-Lorette</a></li>
+</ul>
+</div>
+<div>
+<h4>Contact</h4>
+<div class="footer-contact-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+<a href="tel:4188033323" style="color:var(--gray-400)">(418) 803-3323</a>
+</div>
+<div class="footer-contact-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+<a href="mailto:info@plomberieexpert.ca" style="color:var(--gray-400)">info@plomberieexpert.ca</a>
+</div>
+<div class="footer-contact-item">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+<span>Québec, QC, Canada</span>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2026 Plomberie Expert. Tous droits réservés.</p>
+<p>Licence RBQ</p>
+</div>
+</div>
+</footer>
+
+<!-- Three.js CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+<script>
+(function(){
+'use strict';
+
+/* ====== NAV SCROLL ====== */
+const nav = document.getElementById('nav');
+let lastScroll = 0;
+function onScroll() {
+  const y = window.scrollY;
+  nav.classList.toggle('scrolled', y > 40);
+  lastScroll = y;
+}
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+
+/* ====== MOBILE NAV ====== */
+const hamburger = document.getElementById('navHamburger');
+const mobileNav = document.getElementById('navMobile');
+const mobileClose = document.getElementById('navClose');
+function openMobile() { mobileNav.classList.add('open'); hamburger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+function closeMobile() { mobileNav.classList.remove('open'); hamburger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+hamburger.addEventListener('click', openMobile);
+mobileClose.addEventListener('click', closeMobile);
+mobileNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMobile); });
+
+/* ====== SMOOTH SCROLL ====== */
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click', function(e){
+    var target = document.querySelector(this.getAttribute('href'));
+    if(target){
+      e.preventDefault();
+      var offset = 80;
+      var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({top: top, behavior: 'smooth'});
+    }
+  });
+});
+
+/* ====== SCROLL REVEAL ====== */
+var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!prefersReduced) {
+  var reveals = document.querySelectorAll('.reveal');
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.1, rootMargin: '0px 0px -40px 0px'});
+  reveals.forEach(function(el){ observer.observe(el); });
+} else {
+  document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
+}
+
+/* ====== COUNTER ANIMATION ====== */
+function animateCounter(el) {
+  if (el.dataset.static) return;
+  var target = parseInt(el.dataset.target, 10);
+  var prefix = el.dataset.prefix || '';
+  var suffix = el.dataset.suffix || '';
+  var duration = 1600;
+  var start = null;
+  function step(ts) {
+    if (!start) start = ts;
+    var progress = Math.min((ts - start) / duration, 1);
+    var ease = 1 - Math.pow(1 - progress, 3);
+    var current = Math.round(ease * target);
+    el.textContent = prefix + current + suffix;
+    if (progress < 1) requestAnimationFrame(step);
+  }
+  if (!prefersReduced) {
+    requestAnimationFrame(step);
+  } else {
+    el.textContent = prefix + target + suffix;
+  }
+}
+var statEls = document.querySelectorAll('.stat-number');
+var statObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      animateCounter(entry.target);
+      statObserver.unobserve(entry.target);
+    }
+  });
+}, {threshold: 0.3});
+statEls.forEach(function(el){ statObserver.observe(el); });
+
+/* ====== FAQ ACCORDION ====== */
+document.querySelectorAll('.faq-question').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = this.parentElement;
+    var answer = item.querySelector('.faq-answer');
+    var inner = answer.querySelector('.faq-answer-inner');
+    var isOpen = item.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+      openItem.classList.remove('open');
+      openItem.querySelector('.faq-question').setAttribute('aria-expanded','false');
+      openItem.querySelector('.faq-answer').style.maxHeight = '0';
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      this.setAttribute('aria-expanded','true');
+      answer.style.maxHeight = inner.scrollHeight + 'px';
+    }
+  });
+});
+
+/* ====== THREE.JS HERO BACKGROUND ====== */
+function initHeroCanvas() {
+  if (prefersReduced) return;
+  if (typeof THREE === 'undefined') return;
+
+  var canvas = document.getElementById('hero-canvas');
+  var hero = canvas.parentElement;
+  var renderer = new THREE.WebGLRenderer({canvas: canvas, alpha: true, antialias: false});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(hero.offsetWidth, hero.offsetHeight);
+
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(60, hero.offsetWidth / hero.offsetHeight, 0.1, 100);
+  camera.position.z = 30;
+
+  // Create grid of dots
+  var count = 800;
+  var geo = new THREE.BufferGeometry();
+  var positions = new Float32Array(count * 3);
+  var spread = 60;
+  for (var i = 0; i < count; i++) {
+    positions[i * 3] = (Math.random() - 0.5) * spread;
+    positions[i * 3 + 1] = (Math.random() - 0.5) * spread;
+    positions[i * 3 + 2] = (Math.random() - 0.5) * 20;
+  }
+  geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+  var mat = new THREE.PointsMaterial({
+    color: 0x2563EB,
+    size: 0.12,
+    transparent: true,
+    opacity: 0.5,
+    sizeAttenuation: true
+  });
+
+  var points = new THREE.Points(geo, mat);
+  scene.add(points);
+
+  // Grid lines
+  var lineGeo = new THREE.BufferGeometry();
+  var linePositions = [];
+  var gridSize = 50;
+  var gridStep = 4;
+  for (var x = -gridSize / 2; x <= gridSize / 2; x += gridStep) {
+    linePositions.push(x, -gridSize / 2, 0, x, gridSize / 2, 0);
+  }
+  for (var y = -gridSize / 2; y <= gridSize / 2; y += gridStep) {
+    linePositions.push(-gridSize / 2, y, 0, gridSize / 2, y, 0);
+  }
+  lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+  var lineMat = new THREE.LineBasicMaterial({color: 0x2563EB, transparent: true, opacity: 0.06});
+  var lines = new THREE.LineSegments(lineGeo, lineMat);
+  lines.position.z = -5;
+  scene.add(lines);
+
+  var mouseX = 0, mouseY = 0;
+  document.addEventListener('mousemove', function(e){
+    mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+    mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+  }, {passive: true});
+
+  var rafId;
+  function animate() {
+    rafId = requestAnimationFrame(animate);
+    points.rotation.y += 0.0004;
+    points.rotation.x += 0.0002;
+    lines.rotation.y += 0.0002;
+    camera.position.x += (mouseX * 2 - camera.position.x) * 0.02;
+    camera.position.y += (-mouseY * 2 - camera.position.y) * 0.02;
+    camera.lookAt(scene.position);
+    renderer.render(scene, camera);
+  }
+  animate();
+
+  // Use IntersectionObserver to pause when hero is not visible
+  var heroObs = new IntersectionObserver(function(entries){
+    if (entries[0].isIntersecting) {
+      if (!rafId) animate();
+    } else {
+      cancelAnimationFrame(rafId);
+      rafId = null;
+    }
+  }, {threshold: 0});
+  heroObs.observe(hero);
+
+  window.addEventListener('resize', function(){
+    camera.aspect = hero.offsetWidth / hero.offsetHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(hero.offsetWidth, hero.offsetHeight);
+  });
+}
+
+// Init Three.js when loaded
+if (typeof THREE !== 'undefined') {
+  initHeroCanvas();
+} else {
+  var threeScript = document.querySelector('script[src*="three"]');
+  if (threeScript) {
+    threeScript.addEventListener('load', initHeroCanvas);
+  }
+}
+
+})();
+</script>
+</body>
+</html>
